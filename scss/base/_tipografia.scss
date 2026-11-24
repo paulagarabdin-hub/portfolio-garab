@@ -1,0 +1,80 @@
+@use "../utilities/variables" as *;
+
+/* ========================================
+    IMPORTACIÓN DE FUENTES
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+/* ========================================
+    TÍTULOS
+======================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: $font-heading;
+    color: $color-neutral-dark;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 9vw, 3.5rem);
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.25;
+    max-width: 30ch;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.3;
+    max-width: 35ch;
+}
+
+h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+    max-width: 40ch;
+}
+
+/* ========================================
+    PÁRRAFOS
+======================================== */
+
+p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    max-width: 65ch;
+}
+
+/* ========================================
+    ENLACES
+======================================== */
+
+a {
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-decoration: none;
+    color: $color-accent;
+}
+
+/* ========================================
+    TEXTO PEQUEÑO
+======================================== */
+
+.text-small {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: $color-text;
+}

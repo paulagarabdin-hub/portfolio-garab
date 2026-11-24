@@ -1,0 +1,104 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* ========================================
+    NAVBAR
+======================================== */
+
+.navbar {
+    background-color: $color-background;
+    padding: 0;
+
+    .container-fluid {
+        padding: 0;
+    }
+
+    .nav-link {
+        color: $color-text;
+        transition: color 0.3s ease, background-color 0.3s ease;
+        border-radius: 8px;
+
+        &.active {
+            color: $color-primary;
+        }
+
+        &:hover {
+            color: $color-primary;
+        }
+
+        &:focus-visible {
+            color: $color-primary;
+            outline: 2px solid $color-primary;
+            outline-offset: 3px;
+        }
+
+        &:active {
+            color: $color-neutral-dark;
+            background-color: $color-section;
+        }
+    }
+}
+
+/* ========================================
+    LOGO
+======================================== */
+
+.navbar-brand {
+    img {
+        width: 150px;
+        height: auto;
+    }
+}
+
+/* ========================================
+    MENÚ
+======================================== */
+
+.navbar-nav {
+    gap: 8px;
+
+    @include desktop {
+        gap: 20px;
+    }
+}
+
+/* ========================================
+    BOTÓN HAMBURGUESA
+======================================== */
+
+.navbar-toggler {
+    background-color: transparent;
+    border: none;
+    padding: 8px;
+    transition: background-color 0.3s ease;
+
+    &:focus {
+        box-shadow: none;
+        outline: 2px solid $color-text;
+    }
+
+    &:hover {
+        background-color: $color-section;
+    }
+
+    &:active {
+        background-color: $color-disabled;
+    }
+
+    &[aria-expanded="true"] {
+        .navbar-toggler-icon {
+            display: none;
+        }
+
+        .navbar-close-icon {
+            display: inline-block;
+        }
+    }
+}
+
+.navbar-close-icon {
+    display: none;
+    font-size: 2rem;
+    color: $color-text;
+    line-height: 1;
+}

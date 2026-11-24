@@ -1,0 +1,94 @@
+@use "../utilities/variables" as *;
+
+/* ========================================
+    BOTONES DE BOOTSTRAP
+======================================== */
+
+/* 1. Estilo base compartido */
+
+.btn {
+    font-family: inherit;
+    font-weight: 500;
+    padding: 12px 32px;
+    border-radius: 50px;
+    max-width: 100%;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* 2. Variante primaria */
+
+.btn-primary {
+    background-color: $color-primary;
+    border-color: $color-primary;
+    color: $color-white;
+
+    &:hover {
+        background-color: $color-secondary;
+        border-color: $color-secondary;
+        color: $color-white;
+    }
+
+    &:focus-visible {
+        background-color: $color-primary;
+        border-color: $color-primary;
+        color: $color-white;
+    }
+
+    /* Estados activos de Bootstrap */
+    --bs-btn-active-bg: #{$color-neutral-dark};
+    --bs-btn-active-border-color: #{$color-neutral-dark};
+    --bs-btn-active-color: #{$color-white};
+}
+
+/* 3. Variante outline */
+
+.btn-outline-primary {
+    background-color: transparent;
+    border-color: $color-primary;
+    color: $color-primary;
+
+    &:hover {
+        background-color: $color-primary;
+        border-color: $color-primary;
+        color: $color-white;
+    }
+
+    &:focus-visible {
+        background-color: transparent;
+        border-color: $color-primary;
+        color: $color-primary;
+    }
+
+    // Estados activos de Bootstrap
+    --bs-btn-active-bg: #{$color-neutral-dark};
+    --bs-btn-active-border-color: #{$color-neutral-dark};
+    --bs-btn-active-color: #{$color-white};
+}
+
+/* 4. Estado de foco compartido */
+
+.btn-primary,
+.btn-outline-primary {
+    &:focus-visible {
+        outline: 2px solid $color-primary;
+        outline-offset: 3px;
+        box-shadow: none;
+    }
+}
+
+/* 5. Estado deshabilitado */
+
+.btn {
+
+    &:disabled,
+    &.disabled {
+        background-color: $color-disabled;
+        border-color: $color-disabled;
+        color: $color-text;
+        opacity: 1;
+        pointer-events: none;
+    }
+}
