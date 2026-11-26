@@ -1,10 +1,10 @@
 @use "../utilities/variables" as *;
 
-/* ========================================
-    TARJETAS DE PROYECTOS
-======================================== */
+//  ========================================
+//  TARJETAS DE PROYECTOS
+//  ========================================
 
-/* 1. Estilo base de las tarjetas */
+//  1. Estilo base de las tarjetas
 
 .cards {
     article {
@@ -20,7 +20,7 @@
     }
 }
 
-/* 2. Tarjetas originales */
+//  2. Tarjetas originales
 
 .img-card {
     display: block;
@@ -44,7 +44,7 @@
     }
 }
 
-/* 3. Tarjetas de Bootstrap */
+//  3. Tarjetas de Bootstrap
 
 .cards {
     .card {
@@ -81,9 +81,9 @@
     }
 }
 
-/* ========================================
-    TARJETAS DE SERVICIOS
-======================================== */
+//  ========================================
+//  TARJETAS DE SERVICIOS
+//  ========================================
 
 .service-card {
     background-color: $color-card;

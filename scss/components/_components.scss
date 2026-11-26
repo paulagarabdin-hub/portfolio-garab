@@ -1,10 +1,10 @@
 @use "../utilities/variables" as *;
 
-/* ========================================
-    ETIQUETAS Y LISTAS
-======================================== */
+//  ========================================
+//  ETIQUETAS Y LISTAS
+//  ========================================
 
-/* 1. Etiquetas superiores */
+//  1. Etiquetas superiores
 
 .eyebrow-primary {
     text-transform: uppercase;
@@ -29,14 +29,14 @@
     display: inline-block;
 }
 
-/* 2. Listas */
+//  2. Listas
 
 .tag-list {
     list-style: none;
     color: $color-neutral-medium;
 }
 
-/* 3. Etiquetas tipo pill */
+//  3. Etiquetas tipo pill
 
 .tags-pills {
     display: flex;
@@ -56,9 +56,9 @@
     }
 }
 
-/* ========================================
-    FORMULARIOS
-======================================== */
+//  ========================================
+//  FORMULARIOS
+//  ========================================
 
 .form {
     display: flex;
@@ -75,11 +75,11 @@
     min-height: 24px;
 }
 
-/* ========================================
-    CARRUSEL DE PROYECTOS
-======================================== */
+//  ========================================
+//  CARRUSEL DE PROYECTOS
+//  ========================================
 
-/* 1. Contenedor principal */
+//  1. Contenedor principal
 
 #carouselProyectos {
     width: 100%;
@@ -88,7 +88,7 @@
     margin: 0 auto;
 }
 
-/* 2. Tarjeta del proyecto */
+//  2. Tarjeta del proyecto
 
 .carousel-project {
     display: grid;
@@ -98,7 +98,7 @@
     overflow: hidden;
 }
 
-/* 3. Imagen */
+//  3. Imagen
 
 .carousel-image {
     display: block;
@@ -110,7 +110,7 @@
     margin: 0 auto;
 }
 
-/* 4. Contenido */
+//  4. Contenido
 
 .carousel-content {
     display: flex;
@@ -127,7 +127,7 @@
     }
 }
 
-/* 5. Indicadores */
+//  5. Indicadores
 
 .carousel-indicators {
     bottom: 12px;
@@ -161,7 +161,7 @@
     }
 }
 
-/* 6. Controles de navegación */
+//  6. Controles de navegación
 
 .carousel-control-prev,
 .carousel-control-next {
@@ -188,7 +188,7 @@
     }
 }
 
-/* 7. Iconos de navegación */
+//  7. Iconos de navegación
 
 .carousel-control-prev-icon,
 .carousel-control-next-icon {

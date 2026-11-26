@@ -1,10 +1,10 @@
 @use "../utilities/variables" as *;
 
-/* ========================================
-    BOTONES DE BOOTSTRAP
-======================================== */
+//  ========================================
+//  BOTONES DE BOOTSTRAP
+//  ========================================
 
-/* 1. Estilo base compartido */
+//  1. Estilo base compartido
 
 .btn {
     font-family: inherit;
@@ -18,7 +18,7 @@
         border-color 0.3s ease;
 }
 
-/* 2. Variante primaria */
+//  2. Variante primaria
 
 .btn-primary {
     background-color: $color-primary;
@@ -37,13 +37,13 @@
         color: $color-white;
     }
 
-    /* Estados activos de Bootstrap */
+    // Estados activos de Bootstrap
     --bs-btn-active-bg: #{$color-neutral-dark};
     --bs-btn-active-border-color: #{$color-neutral-dark};
     --bs-btn-active-color: #{$color-white};
 }
 
-/* 3. Variante outline */
+//  3. Variante outline
 
 .btn-outline-primary {
     background-color: transparent;
@@ -68,7 +68,7 @@
     --bs-btn-active-color: #{$color-white};
 }
 
-/* 4. Estado de foco compartido */
+//  4. Estado de foco compartido
 
 .btn-primary,
 .btn-outline-primary {
@@ -79,7 +79,7 @@
     }
 }
 
-/* 5. Estado deshabilitado */
+//  5. Estado deshabilitado
 
 .btn {
 

@@ -1,11 +1,11 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
-/* ========================================
-    7. LAYOUTS Y CONTENEDORES
-======================================== */
+//  ========================================
+//  7. LAYOUTS Y CONTENEDORES
+//  ========================================
 
-/* 7.1. Contenedor principal */
+//  7.1. Contenedor principal
 
 .page-container {
     display: flex;
@@ -16,13 +16,13 @@
     padding: 2rem clamp(1rem, 4vw, 3rem);
     gap: clamp(3rem, 7vw, 5rem);
 
-    /* Desktop: mayor espacio interior */
+    //  Desktop: mayor espacio interior
     @include wide {
         padding: 4rem clamp(2rem, 5vw, 5rem);
     }
 }
 
-/* 7.2. Contenedores de contenido */
+//  7.2. Contenedores de contenido
 
 .content-row {
     display: flex;
@@ -38,7 +38,7 @@
     align-items: center;
 }
 
-/* 7.3. Layout de Hero */
+//  7.3. Layout de Hero
 
 .text-hero {
     display: flex;
@@ -58,7 +58,7 @@
     flex: 1 1 200px;
 }
 
-/* 7.4. Layout de proyectos */
+//  7.4. Layout de proyectos
 
 .projects {
     display: flex;
@@ -76,7 +76,7 @@
     flex-wrap: wrap;
 }
 
-/* 7.5. Layout de CTA */
+//  7.5. Layout de CTA
 
 .cta-content {
     background-color: $color-section;
@@ -97,11 +97,11 @@
 }
 
 
-/* ========================================
-    9. HOME — RESPONSIVE MOBILE FIRST
-======================================== */
+//  ========================================
+//  9. HOME — RESPONSIVE MOBILE FIRST
+//  ========================================
 
-/* 9.1. Contenedor principal */
+//  9.1. Contenedor principal
 
 .home-page {
     .page-container {
@@ -110,7 +110,7 @@
         gap: clamp(3rem, 7vw, 5rem);
     }
 
-    // 9.2. Hero: áreas nombradas, una columna en mobile
+    //  9.2. Hero: áreas nombradas, una columna en mobile
 
     .hero {
         display: grid;
@@ -148,7 +148,7 @@
         height: auto;
     }
 
-    /* 9.3. Segundo uso de Grid: tarjetas en columnas con fr */
+    //  9.3. Segundo uso de Grid: tarjetas en columnas con fr
 
     .cards {
         display: grid;
@@ -173,7 +173,7 @@
         }
     }
 
-    /* 9.4. Tablet: dos columnas para los proyectos */
+    //  9.4. Tablet: dos columnas para los proyectos
 
     @include tablet {
         .cards {
@@ -181,7 +181,7 @@
         }
     }
 
-    /* 9.5. Desktop: hero en dos áreas horizontales */
+    //  9.5. Desktop: hero en dos áreas horizontales
 
     @include wide {
         .hero {
@@ -197,13 +197,13 @@
 }
 
 
-/* ========================================
-    10. SERVICIOS — RESPONSIVE MOBILE FIRST
-======================================== */
+//  ========================================
+//  10. SERVICIOS — RESPONSIVE MOBILE FIRST
+//  ========================================
 
 .services-page {
 
-    /* Presentación */
+    //  Presentación
 
     .services-intro {
         display: flex;
@@ -222,14 +222,14 @@
         }
     }
 
-    /* Sección de servicios */
+    //  Sección de servicios
 
     .section-content {
         width: 100%;
         gap: 24px;
     }
 
-    /* Grid: una columna en mobile */
+    //  Grid: una columna en mobile
 
     .services-grid {
         display: grid;
@@ -238,7 +238,7 @@
         width: 100%;
     }
 
-    /* Cards de Bootstrap personalizadas */
+    //  Cards de Bootstrap personalizadas
 
     .service-card {
         width: 100%;
@@ -273,7 +273,7 @@
         }
     }
 
-    /* CTA */
+    //  CTA
 
     .cta-content {
         width: 100%;
@@ -284,7 +284,7 @@
         }
     }
 
-    /* Tablet */
+    //  Tablet
 
     @include tablet {
         .services-grid {
@@ -300,7 +300,7 @@
         }
     }
 
-    /* Desktop */
+    //  Desktop
 
     @include wide {
         .services-grid {
@@ -310,11 +310,11 @@
 }
 
 
-/* ========================================
-    11. PROYECTOS — RESPONSIVE MOBILE FIRST
-======================================== */
+//  ========================================
+//  11. PROYECTOS — RESPONSIVE MOBILE FIRST
+//  ========================================
 
-/* Tablet */
+//  Tablet
 
 @include tablet {
     .carousel-project {
@@ -327,7 +327,7 @@
     }
 }
 
-/* Desktop */
+//  Desktop
 
 @include wide {
     .carousel-content {
@@ -340,13 +340,13 @@
 }
 
 
-/* ========================================
-    12. SOBRE MÍ — RESPONSIVE MOBILE FIRST
-======================================== */
+//  ========================================
+//  12. SOBRE MÍ — RESPONSIVE MOBILE FIRST
+//  ========================================
 
 .about-page {
 
-    /* Mobile: hero en una columna */
+    //  Mobile: hero en una columna
 
     .hero {
         display: grid;
@@ -370,7 +370,7 @@
         margin: 0 auto;
     }
 
-    /* Secciones de contenido */
+    //  Secciones de contenido
 
     .section-content {
         width: 100%;
@@ -391,7 +391,7 @@
         }
     }
 
-    /* Stack: etiquetas en filas con salto automático */
+    //  Stack: etiquetas en filas con salto automático
 
     .section-content>.tags-pills {
         display: flex;
@@ -409,7 +409,7 @@
         }
     }
 
-    /* Tablet */
+    //  Tablet
 
     @include tablet {
         .content-row {
@@ -417,7 +417,7 @@
         }
     }
 
-    /* Desktop */
+    //  Desktop
 
     @include wide {
         .hero {
@@ -431,27 +431,27 @@
 }
 
 
-/* ========================================
-    13. CONTACTO — MOBILE FIRST
-======================================== */
+//  ========================================
+//  13. CONTACTO — MOBILE FIRST
+//  ========================================
 
 .contact-page {
 
-    /* Secciones */
+    //  Secciones
 
     .section-content {
         width: 100%;
         align-items: center;
         text-align: center;
 
-        /* Ancho compartido del texto y formulario */
+        //  Ancho compartido del texto y formulario 
 
         >p {
             width: 100%;
             max-width: 900px;
         }
 
-        /* Pills de Contacto */
+        //  Pills de Contacto
 
         .tags-pills {
             display: flex;
@@ -471,7 +471,7 @@
         }
     }
 
-    /* Formulario de Contacto */
+    //  Formulario de Contacto
 
     .contact-section {
         display: flex;
@@ -504,7 +504,7 @@
             width: 100%;
             max-width: none;
 
-            /* Estados */
+            // Estados
 
             &:hover:not(:focus) {
                 border-color: $color-primary;
@@ -526,13 +526,13 @@
 }
 
 
-/* ========================================
-    14. DERIVA — MOBILE FIRST
-======================================== */
+//  ========================================
+//  14. DERIVA — MOBILE FIRST
+//  ========================================
 
 .deriva-page {
 
-    /* Hero */
+    //  Hero
 
     .deriva-hero {
         display: flex;
@@ -565,7 +565,7 @@
         border-radius: 16px;
     }
 
-    /* Secciones */
+    //  Secciones
 
     .deriva-section {
         display: flex;
@@ -580,7 +580,7 @@
         }
     }
 
-    /* Grid de perfiles */
+    //  Grid de perfiles
 
     .deriva-profiles {
         display: grid;
@@ -589,7 +589,7 @@
         width: 100%;
     }
 
-    /* Grid de etapas */
+    //  Grid de etapas
 
     .deriva-stages {
         display: grid;
@@ -598,7 +598,7 @@
         width: 100%;
     }
 
-    /* Tarjetas informativas */
+    // Tarjetas informativas
 
     .deriva-card {
         display: flex;
@@ -624,7 +624,7 @@
         }
     }
 
-    /* Grid de pantallas */
+    //  Grid de pantallas
 
     .deriva-flows {
         display: grid;
@@ -633,7 +633,7 @@
         width: 100%;
     }
 
-    /* Presentación de cada flujo */
+    //  Presentación de cada flujo
 
     .deriva-flow {
         display: flex;
@@ -650,7 +650,7 @@
             margin: 0;
         }
 
-        /* Imágenes de los flujos */
+        // Imágenes de los flujos
 
         img {
             display: block;
@@ -661,7 +661,7 @@
             border-radius: 16px;
         }
 
-        /* Títulos de los flujos */
+        //  Títulos de los flujos
 
         figcaption {
             font-weight: 600;
@@ -669,14 +669,14 @@
             text-align: center;
         }
 
-        /* Descripción de los flujos */
+        //  Descripción de los flujos
 
         >p {
             margin: 0;
         }
     }
 
-    /* Tablet */
+    //  Tablet
 
     @include tablet {
 
@@ -695,7 +695,7 @@
         }
     }
 
-    /* Desktop */
+    //  Desktop
 
     @include wide {
 
